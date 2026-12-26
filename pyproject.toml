@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shadow-ai-repo-config-scanner"
+version = "0.1.0"
+description = "Scans repo MCP and agent rule configs for hardcoded tokens, auto-approve flags, and poisoning"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Ejaj Mahmud", email = "dev@ejajmahmud.com"}
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = []
+
+[project.scripts]
+shadow-ai-repo-config-scanner = "shadow_ai_repo_config_scanner.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["shadow_ai_repo_config_scanner*"]
